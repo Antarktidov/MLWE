@@ -35,7 +35,7 @@ A PHP Laravel 13 Wiki Engine with comments and more.
 clone repository via git and install laravel via composer:
 ```bash
   git clone https://github.com/Antarktidov/MyLaravelWikiEngine.git
-  cd MLWE
+  cd MyLaravelWikiEngine
   composer install
 ```
 Once the project is installed configure it as [any other Laravel app](https://laravel.com/docs/11.x/installation#initial-configuration).
